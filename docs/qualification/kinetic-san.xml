@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="104"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="23"
+	timestamp="2026-12-01T10:07:25"
+	>
+	<testcase name="contract" classname="contract" time="0.227859" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="spsc_ring" classname="spsc_ring" time="0.192112" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="sequence_analyzer" classname="sequence_analyzer" time="0.154887" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="snapshot_buffer" classname="snapshot_buffer" time="0.202339" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="shadow_order_book" classname="shadow_order_book" time="0.301748" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="grid_density" classname="grid_density" time="0.167214" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="wendland_c2_kernel" classname="wendland_c2_kernel" time="0.167504" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="density_diagnostics" classname="density_diagnostics" time="0.19656" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="operator_split_solver" classname="operator_split_solver" time="0.164484" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pde_forcing_model" classname="pde_forcing_model" time="0.169318" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pde_acceptance_gate" classname="pde_acceptance_gate" time="0.191017" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="bounded_pde_stepper" classname="bounded_pde_stepper" time="0.162368" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="kinetic_pipeline" classname="kinetic_pipeline" time="0.163724" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_pde_runtime" classname="pipeline_pde_runtime" time="0.202707" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_bounded_pde" classname="pipeline_bounded_pde" time="0.178113" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="feature_engine" classname="feature_engine" time="0.167884" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="decayed_ofi" classname="decayed_ofi" time="0.17173" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_stationary_ofi" classname="pipeline_stationary_ofi" time="0.162452" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="multi_horizon_ofi" classname="multi_horizon_ofi" time="0.157489" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_multi_horizon_ofi" classname="pipeline_multi_horizon_ofi" time="0.203107" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="ofi_deployment_gate" classname="ofi_deployment_gate" time="0.154872" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_ofi_deployment" classname="pipeline_ofi_deployment" time="0.169488" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="multi_horizon_pressure" classname="multi_horizon_pressure" time="0.204024" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_multi_horizon_pressure" classname="pipeline_multi_horizon_pressure" time="0.182886" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pressure_deployment_gate" classname="pressure_deployment_gate" time="0.201817" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_pressure_deployment" classname="pipeline_pressure_deployment" time="0.265567" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="deterministic_signal" classname="deterministic_signal" time="0.215135" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pressure_signal" classname="pressure_signal" time="0.255018" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_pressure_signal" classname="pipeline_pressure_signal" time="0.246145" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_deployment_gate" classname="signal_deployment_gate" time="0.198633" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_signal_deployment" classname="pipeline_signal_deployment" time="0.151623" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_publication" classname="signal_publication" time="0.171302" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_publication_queue" classname="signal_publication_queue" time="0.205188" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_epoch_gate" classname="signal_epoch_gate" time="0.163957" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_output_consumer" classname="signal_output_consumer" time="0.154202" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_wire_codec" classname="signal_wire_codec" time="0.192864" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_archive" classname="signal_quarantine_archive" time="0.14944" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_archive_record" classname="signal_quarantine_archive_record" time="0.177057" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_archive_audit" classname="signal_quarantine_archive_audit" time="0.202457" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_replay_candidate" classname="signal_quarantine_replay_candidate" time="0.330801" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_replay_authorization" classname="signal_quarantine_replay_authorization" time="0.31235" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_offline_replay" classname="signal_quarantine_offline_replay" time="0.424552" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_offline_replay_session" classname="signal_quarantine_offline_replay_session" time="0.300965" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_offline_replay_command" classname="signal_quarantine_offline_replay_command" time="0.197051" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_offline_replay_supervisor" classname="signal_quarantine_offline_replay_supervisor" time="0.235424" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_offline_transcript_codec" classname="signal_quarantine_offline_transcript_codec" time="0.45957" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_wire_adapter" classname="signal_wire_adapter" time="0.422151" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_transport_pump" classname="signal_transport_pump" time="0.268731" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="kernel_drop_counter" classname="kernel_drop_counter" time="0.320299" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_transport_session" classname="signal_transport_session" time="0.399709" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_session_wire_codec" classname="signal_session_wire_codec" time="0.218416" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_signal_publication" classname="pipeline_signal_publication" time="0.317701" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_signal_delivery" classname="pipeline_signal_delivery" time="0.178513" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="vectorized_density" classname="vectorized_density" time="0.372896" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="conservative_density_parity" classname="conservative_density_parity" time="0.162469" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="density_parity_gate" classname="density_parity_gate" time="0.368148" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="pipeline_density_oracle" classname="pipeline_density_oracle" time="0.178964" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="density_oracle_sampling" classname="density_oracle_sampling" time="0.282245" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="density_evaluation_scheduler" classname="density_evaluation_scheduler" time="0.153025" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="scheduled_density_pipeline" classname="scheduled_density_pipeline" time="0.171855" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="scheduled_consumer_pump" classname="scheduled_consumer_pump" time="0.198949" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="latency_histogram" classname="latency_histogram" time="0.149535" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="fault_injection" classname="fault_injection" time="0.184726" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="replay_harness" classname="replay_harness" time="0.19538" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="replay_trace" classname="replay_trace" time="0.152971" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="snapshot_seed_replay" classname="snapshot_seed_replay" time="0.168792" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="state_vector" classname="state_vector" time="0.196414" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="consumer_pump" classname="consumer_pump" time="0.154667" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="ipc_abi" classname="ipc_abi" time="0.173865" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="consumer_metrics" classname="consumer_metrics" time="0.199797" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="thread_affinity" classname="thread_affinity" time="0.188149" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="latency_gate" classname="latency_gate" time="0.166019" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="affinity_matrix" classname="affinity_matrix" time="0.172975" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="latency_campaign" classname="latency_campaign" time="0.157479" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="cpu_topology" classname="cpu_topology" time="0.162283" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_domain" classname="clock_domain" time="0.212845" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="host_clock" classname="host_clock" time="0.181789" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_trace_collector" classname="clock_trace_collector" time="0.362016" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_session" classname="clock_calibration_session" time="0.185355" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_profile_publisher" classname="clock_profile_publisher" time="0.475852" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_profile_lease" classname="clock_profile_lease" time="0.155786" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="leased_end_to_end_latency" classname="leased_end_to_end_latency" time="0.193531" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="leased_profile_rotation" classname="leased_profile_rotation" time="0.321219" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_profile_refresh_scheduler" classname="clock_profile_refresh_scheduler" time="0.343456" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_profile" classname="clock_calibration_profile" time="0.38448" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_trace" classname="clock_calibration_trace" time="0.326823" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_report" classname="clock_calibration_report" time="0.19142" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_deployment" classname="clock_calibration_deployment" time="0.347529" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_trace_codec" classname="clock_calibration_trace_codec" time="0.301211" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="clock_calibration_wire_replay" classname="clock_calibration_wire_replay" time="0.258186" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="latency_campaign_runner" classname="latency_campaign_runner" time="0.265196" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="end_to_end_latency_campaign" classname="end_to_end_latency_campaign" time="0.434195" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="unix_datagram_signal_endpoint" classname="unix_datagram_signal_endpoint" time="0.319466" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="posix_signal_quarantine_archive" classname="posix_signal_quarantine_archive" time="0.512901" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="posix_signal_quarantine_archive_scanner" classname="posix_signal_quarantine_archive_scanner" time="0.20502" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="signal_quarantine_offline_replay_integration" classname="signal_quarantine_offline_replay_integration" time="0.168919" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="posix_signal_quarantine_offline_replay_bridge" classname="posix_signal_quarantine_offline_replay_bridge" time="0.165049" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="posix_signal_quarantine_offline_transcript_archive" classname="posix_signal_quarantine_offline_transcript_archive" time="0.173912" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="unix_datagram_signal_receiver" classname="unix_datagram_signal_receiver" time="0.161034" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="unix_datagram_signal_session_binding" classname="unix_datagram_signal_session_binding" time="0.168385" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="unix_datagram_signal_session_coordinator" classname="unix_datagram_signal_session_coordinator" time="0.19251" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="ipc_cross_process" classname="ipc_cross_process" time="0.18436" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="named_shm_region" classname="named_shm_region" time="0.156912" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="posix_shm_ring" classname="posix_shm_ring" time="0.205539" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+</testsuite>

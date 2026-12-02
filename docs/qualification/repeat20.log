@@ -1,0 +1,85 @@
+Test project /local/local_host/admission/kinetic-lob-engine/build
+    Start 80: clock_profile_publisher
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.37 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.01 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+    Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Start 83: leased_profile_rotation
+1/2 Test #83: leased_profile_rotation ..........   Passed    0.00 sec
+    Test #80: clock_profile_publisher ..........   Passed    0.53 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+    Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+    Start 80: clock_profile_publisher
+2/2 Test #80: clock_profile_publisher ..........   Passed    0.01 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   0.64 sec

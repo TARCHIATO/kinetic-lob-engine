@@ -1,0 +1,12 @@
+-- The CXX compiler identification is AppleClang 17.0.0.17000013
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at CMakeLists.txt:1083 (message):
+  KINETIC_ENABLE_AVX512 requires an x86 target; this host cannot qualify that
+  instruction set
+
+
+-- Configuring incomplete, errors occurred!

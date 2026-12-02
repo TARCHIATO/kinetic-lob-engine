@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="2"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="0"
+	timestamp="2026-12-01T10:04:23"
+	>
+	<testcase name="clock_profile_publisher" classname="clock_profile_publisher" time="0.00517971" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="leased_profile_rotation" classname="leased_profile_rotation" time="0.00328488" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+</testsuite>

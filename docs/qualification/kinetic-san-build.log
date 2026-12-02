@@ -1,0 +1,361 @@
+[  0%] Building CXX object CMakeFiles/kinetic_contract.dir/src/contract/CanonicalRecord.cpp.o
+[  0%] Building CXX object CMakeFiles/kinetic_contract.dir/src/ipc/ControlBlock.cpp.o
+[  1%] Building CXX object CMakeFiles/kinetic_contract.dir/src/ipc/SharedMemoryRegion.cpp.o
+[  1%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sequencing/SequenceAnalyzer.cpp.o
+[  1%] Building CXX object CMakeFiles/kinetic_contract.dir/src/snapshot/SnapshotBuffer.cpp.o
+[  2%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sph/DensityEngine.cpp.o
+[  2%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/OperatorSplitSolver.cpp.o
+[  3%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/PdeForcingModel.cpp.o
+[  3%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/PdeAcceptanceGate.cpp.o
+[  3%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/BoundedPdeStepper.cpp.o
+[  4%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/FeatureEngine.cpp.o
+[  4%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/DecayedOfi.cpp.o
+[  5%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/MultiHorizonOfi.cpp.o
+[  5%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/OfiDeploymentGate.cpp.o
+[  5%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/MultiHorizonPressure.cpp.o
+[  6%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/PressureDeploymentGate.cpp.o
+[  6%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/DeterministicSignal.cpp.o
+[  7%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PressureSignal.cpp.o
+[  7%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalDeploymentGate.cpp.o
+[  7%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalPublication.cpp.o
+[  8%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalEpochGate.cpp.o
+[  8%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalOutputConsumer.cpp.o
+[  8%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalWireCodec.cpp.o
+[  9%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchive.cpp.o
+[  9%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchiveAudit.cpp.o
+[ 10%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchiveRecord.cpp.o
+[ 10%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineReplayAuthorization.cpp.o
+[ 10%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineReplayCandidate.cpp.o
+[ 11%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplay.cpp.o
+[ 11%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplayCommand.cpp.o
+[ 12%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplaySession.cpp.o
+[ 12%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplaySupervisor.cpp.o
+[ 12%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineTranscriptCodec.cpp.o
+[ 13%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalTransportSession.cpp.o
+[ 13%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalSessionWireCodec.cpp.o
+[ 14%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sph/VectorizedDensityEngine.cpp.o
+[ 14%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sph/WendlandC2Kernel.cpp.o
+[ 14%] Building CXX object CMakeFiles/kinetic_contract.dir/src/performance/HostClock.cpp.o
+[ 15%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineReplayBridge.cpp.o
+[ 15%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineTranscriptArchive.cpp.o
+[ 16%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineTranscriptVerifier.cpp.o
+[ 16%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineArchive.cpp.o
+[ 16%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineArchiveScanner.cpp.o
+[ 17%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalEndpoint.cpp.o
+[ 17%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalReceiver.cpp.o
+[ 17%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalSessionBinding.cpp.o
+[ 18%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalSessionCoordinator.cpp.o
+[ 18%] Linking CXX static library libkinetic_contract.a
+[ 18%] Built target kinetic_contract
+[ 18%] Building CXX object CMakeFiles/test_contract.dir/tests/test_contract.cpp.o
+[ 19%] Building CXX object CMakeFiles/test_spsc_ring.dir/tests/test_spsc_ring.cpp.o
+[ 19%] Linking CXX executable test_contract
+[ 19%] Linking CXX executable test_spsc_ring
+[ 19%] Built target test_contract
+[ 19%] Built target test_spsc_ring
+[ 19%] Building CXX object CMakeFiles/test_sequence_analyzer.dir/tests/test_sequence_analyzer.cpp.o
+[ 19%] Building CXX object CMakeFiles/test_snapshot_buffer.dir/tests/test_snapshot_buffer.cpp.o
+[ 20%] Linking CXX executable test_sequence_analyzer
+[ 21%] Linking CXX executable test_snapshot_buffer
+[ 21%] Built target test_sequence_analyzer
+[ 21%] Built target test_snapshot_buffer
+[ 21%] Building CXX object CMakeFiles/test_shadow_order_book.dir/tests/test_shadow_order_book.cpp.o
+[ 22%] Building CXX object CMakeFiles/test_grid_density.dir/tests/test_grid_density.cpp.o
+[ 22%] Linking CXX executable test_grid_density
+[ 22%] Built target test_grid_density
+[ 22%] Building CXX object CMakeFiles/test_wendland_c2_kernel.dir/tests/test_wendland_c2_kernel.cpp.o
+[ 23%] Linking CXX executable test_shadow_order_book
+[ 23%] Built target test_shadow_order_book
+[ 23%] Building CXX object CMakeFiles/test_density_diagnostics.dir/tests/test_density_diagnostics.cpp.o
+[ 24%] Linking CXX executable test_wendland_c2_kernel
+[ 24%] Built target test_wendland_c2_kernel
+[ 24%] Building CXX object CMakeFiles/test_operator_split_solver.dir/tests/test_operator_split_solver.cpp.o
+[ 25%] Linking CXX executable test_density_diagnostics
+[ 25%] Built target test_density_diagnostics
+[ 26%] Building CXX object CMakeFiles/test_pde_forcing_model.dir/tests/test_pde_forcing_model.cpp.o
+[ 26%] Linking CXX executable test_operator_split_solver
+[ 26%] Built target test_operator_split_solver
+[ 27%] Building CXX object CMakeFiles/test_pde_acceptance_gate.dir/tests/test_pde_acceptance_gate.cpp.o
+[ 27%] Linking CXX executable test_pde_acceptance_gate
+[ 27%] Linking CXX executable test_pde_forcing_model
+[ 27%] Built target test_pde_acceptance_gate
+[ 27%] Built target test_pde_forcing_model
+[ 27%] Building CXX object CMakeFiles/test_bounded_pde_stepper.dir/tests/test_bounded_pde_stepper.cpp.o
+[ 27%] Building CXX object CMakeFiles/test_kinetic_pipeline.dir/tests/test_kinetic_pipeline.cpp.o
+[ 28%] Linking CXX executable test_bounded_pde_stepper
+[ 28%] Built target test_bounded_pde_stepper
+[ 28%] Building CXX object CMakeFiles/test_pipeline_pde_runtime.dir/tests/test_pipeline_pde_runtime.cpp.o
+[ 29%] Linking CXX executable test_kinetic_pipeline
+[ 29%] Built target test_kinetic_pipeline
+[ 29%] Building CXX object CMakeFiles/test_pipeline_bounded_pde.dir/tests/test_pipeline_bounded_pde.cpp.o
+[ 30%] Linking CXX executable test_pipeline_pde_runtime
+[ 30%] Built target test_pipeline_pde_runtime
+[ 31%] Linking CXX executable test_pipeline_bounded_pde
+[ 32%] Building CXX object CMakeFiles/test_feature_engine.dir/tests/test_feature_engine.cpp.o
+[ 32%] Built target test_pipeline_bounded_pde
+[ 32%] Building CXX object CMakeFiles/test_decayed_ofi.dir/tests/test_decayed_ofi.cpp.o
+[ 33%] Linking CXX executable test_decayed_ofi
+[ 33%] Built target test_decayed_ofi
+[ 33%] Building CXX object CMakeFiles/test_pipeline_stationary_ofi.dir/tests/test_pipeline_stationary_ofi.cpp.o
+[ 33%] Linking CXX executable test_feature_engine
+[ 33%] Built target test_feature_engine
+[ 33%] Building CXX object CMakeFiles/test_multi_horizon_ofi.dir/tests/test_multi_horizon_ofi.cpp.o
+[ 33%] Linking CXX executable test_pipeline_stationary_ofi
+[ 33%] Linking CXX executable test_multi_horizon_ofi
+[ 33%] Built target test_pipeline_stationary_ofi
+[ 33%] Building CXX object CMakeFiles/test_pipeline_multi_horizon_ofi.dir/tests/test_pipeline_multi_horizon_ofi.cpp.o
+[ 33%] Built target test_multi_horizon_ofi
+[ 33%] Building CXX object CMakeFiles/test_ofi_deployment_gate.dir/tests/test_ofi_deployment_gate.cpp.o
+[ 34%] Linking CXX executable test_ofi_deployment_gate
+[ 34%] Built target test_ofi_deployment_gate
+[ 34%] Building CXX object CMakeFiles/test_pipeline_ofi_deployment.dir/tests/test_pipeline_ofi_deployment.cpp.o
+[ 34%] Linking CXX executable test_pipeline_multi_horizon_ofi
+[ 34%] Built target test_pipeline_multi_horizon_ofi
+[ 35%] Building CXX object CMakeFiles/test_multi_horizon_pressure.dir/tests/test_multi_horizon_pressure.cpp.o
+[ 36%] Linking CXX executable test_pipeline_ofi_deployment
+[ 36%] Built target test_pipeline_ofi_deployment
+[ 37%] Building CXX object CMakeFiles/test_pipeline_multi_horizon_pressure.dir/tests/test_pipeline_multi_horizon_pressure.cpp.o
+[ 37%] Linking CXX executable test_multi_horizon_pressure
+[ 37%] Built target test_multi_horizon_pressure
+[ 38%] Building CXX object CMakeFiles/test_pressure_deployment_gate.dir/tests/test_pressure_deployment_gate.cpp.o
+[ 38%] Linking CXX executable test_pipeline_multi_horizon_pressure
+[ 38%] Linking CXX executable test_pressure_deployment_gate
+[ 38%] Built target test_pipeline_multi_horizon_pressure
+[ 38%] Building CXX object CMakeFiles/test_pipeline_pressure_deployment.dir/tests/test_pipeline_pressure_deployment.cpp.o
+[ 38%] Built target test_pressure_deployment_gate
+[ 38%] Building CXX object CMakeFiles/test_deterministic_signal.dir/tests/test_deterministic_signal.cpp.o
+[ 39%] Linking CXX executable test_deterministic_signal
+[ 39%] Built target test_deterministic_signal
+[ 39%] Linking CXX executable test_pipeline_pressure_deployment
+[ 39%] Building CXX object CMakeFiles/test_pressure_signal.dir/tests/test_pressure_signal.cpp.o
+[ 39%] Built target test_pipeline_pressure_deployment
+[ 40%] Building CXX object CMakeFiles/test_pipeline_pressure_signal.dir/tests/test_pipeline_pressure_signal.cpp.o
+[ 41%] Linking CXX executable test_pressure_signal
+[ 41%] Built target test_pressure_signal
+[ 41%] Building CXX object CMakeFiles/test_signal_deployment_gate.dir/tests/test_signal_deployment_gate.cpp.o
+[ 41%] Linking CXX executable test_pipeline_pressure_signal
+[ 41%] Built target test_pipeline_pressure_signal
+[ 41%] Building CXX object CMakeFiles/test_pipeline_signal_deployment.dir/tests/test_pipeline_signal_deployment.cpp.o
+[ 41%] Linking CXX executable test_signal_deployment_gate
+[ 41%] Built target test_signal_deployment_gate
+[ 41%] Building CXX object CMakeFiles/test_signal_publication.dir/tests/test_signal_publication.cpp.o
+[ 42%] Linking CXX executable test_pipeline_signal_deployment
+[ 42%] Built target test_pipeline_signal_deployment
+[ 42%] Building CXX object CMakeFiles/test_signal_publication_queue.dir/tests/test_signal_publication_queue.cpp.o
+[ 43%] Linking CXX executable test_signal_publication
+[ 43%] Built target test_signal_publication
+[ 44%] Building CXX object CMakeFiles/test_signal_epoch_gate.dir/tests/test_signal_epoch_gate.cpp.o
+[ 44%] Linking CXX executable test_signal_publication_queue
+[ 44%] Built target test_signal_publication_queue
+[ 44%] Building CXX object CMakeFiles/test_signal_output_consumer.dir/tests/test_signal_output_consumer.cpp.o
+[ 44%] Linking CXX executable test_signal_epoch_gate
+[ 44%] Built target test_signal_epoch_gate
+[ 45%] Building CXX object CMakeFiles/test_signal_wire_codec.dir/tests/test_signal_wire_codec.cpp.o
+[ 46%] Linking CXX executable test_signal_output_consumer
+[ 46%] Built target test_signal_output_consumer
+[ 46%] Linking CXX executable test_signal_wire_codec
+[ 47%] Building CXX object CMakeFiles/test_signal_quarantine_archive.dir/tests/test_signal_quarantine_archive.cpp.o
+[ 47%] Built target test_signal_wire_codec
+[ 47%] Building CXX object CMakeFiles/test_signal_quarantine_archive_record.dir/tests/test_signal_quarantine_archive_record.cpp.o
+[ 47%] Linking CXX executable test_signal_quarantine_archive
+[ 47%] Built target test_signal_quarantine_archive
+[ 48%] Linking CXX executable test_signal_quarantine_archive_record
+[ 49%] Building CXX object CMakeFiles/test_signal_quarantine_archive_audit.dir/tests/test_signal_quarantine_archive_audit.cpp.o
+[ 49%] Built target test_signal_quarantine_archive_record
+[ 50%] Building CXX object CMakeFiles/test_signal_quarantine_replay_candidate.dir/tests/test_signal_quarantine_replay_candidate.cpp.o
+[ 50%] Linking CXX executable test_signal_quarantine_archive_audit
+[ 50%] Built target test_signal_quarantine_archive_audit
+[ 50%] Linking CXX executable test_signal_quarantine_replay_candidate
+[ 51%] Building CXX object CMakeFiles/test_signal_quarantine_replay_authorization.dir/tests/test_signal_quarantine_replay_authorization.cpp.o
+[ 51%] Built target test_signal_quarantine_replay_candidate
+[ 51%] Building CXX object CMakeFiles/test_signal_quarantine_offline_replay.dir/tests/test_signal_quarantine_offline_replay.cpp.o
+[ 51%] Linking CXX executable test_signal_quarantine_replay_authorization
+[ 52%] Linking CXX executable test_signal_quarantine_offline_replay
+[ 52%] Built target test_signal_quarantine_replay_authorization
+[ 52%] Building CXX object CMakeFiles/test_signal_quarantine_offline_replay_session.dir/tests/test_signal_quarantine_offline_replay_session.cpp.o
+[ 52%] Built target test_signal_quarantine_offline_replay
+[ 52%] Building CXX object CMakeFiles/test_signal_quarantine_offline_replay_command.dir/tests/test_signal_quarantine_offline_replay_command.cpp.o
+[ 52%] Linking CXX executable test_signal_quarantine_offline_replay_command
+[ 53%] Linking CXX executable test_signal_quarantine_offline_replay_session
+[ 53%] Built target test_signal_quarantine_offline_replay_command
+[ 53%] Built target test_signal_quarantine_offline_replay_session
+[ 53%] Building CXX object CMakeFiles/test_signal_quarantine_offline_replay_supervisor.dir/tests/test_signal_quarantine_offline_replay_supervisor.cpp.o
+[ 53%] Building CXX object CMakeFiles/test_signal_quarantine_offline_transcript_codec.dir/tests/test_signal_quarantine_offline_transcript_codec.cpp.o
+[ 54%] Linking CXX executable test_signal_quarantine_offline_replay_supervisor
+[ 54%] Linking CXX executable test_signal_quarantine_offline_transcript_codec
+[ 54%] Built target test_signal_quarantine_offline_replay_supervisor
+[ 54%] Built target test_signal_quarantine_offline_transcript_codec
+[ 55%] Building CXX object CMakeFiles/test_signal_wire_adapter.dir/tests/test_signal_wire_adapter.cpp.o
+[ 55%] Building CXX object CMakeFiles/test_signal_transport_pump.dir/tests/test_signal_transport_pump.cpp.o
+[ 56%] Linking CXX executable test_signal_transport_pump
+[ 56%] Built target test_signal_transport_pump
+[ 57%] Building CXX object CMakeFiles/test_kernel_drop_counter.dir/tests/test_kernel_drop_counter.cpp.o
+[ 57%] Linking CXX executable test_signal_wire_adapter
+[ 57%] Linking CXX executable test_kernel_drop_counter
+[ 57%] Built target test_signal_wire_adapter
+[ 57%] Building CXX object CMakeFiles/test_signal_transport_session.dir/tests/test_signal_transport_session.cpp.o
+[ 57%] Built target test_kernel_drop_counter
+[ 57%] Building CXX object CMakeFiles/test_signal_session_wire_codec.dir/tests/test_signal_session_wire_codec.cpp.o
+[ 57%] Linking CXX executable test_signal_transport_session
+[ 57%] Built target test_signal_transport_session
+[ 58%] Linking CXX executable test_signal_session_wire_codec
+[ 58%] Building CXX object CMakeFiles/test_pipeline_signal_publication.dir/tests/test_pipeline_signal_publication.cpp.o
+[ 58%] Built target test_signal_session_wire_codec
+[ 59%] Building CXX object CMakeFiles/test_pipeline_signal_delivery.dir/tests/test_pipeline_signal_delivery.cpp.o
+[ 60%] Linking CXX executable test_pipeline_signal_publication
+[ 60%] Built target test_pipeline_signal_publication
+[ 60%] Linking CXX executable test_pipeline_signal_delivery
+[ 60%] Building CXX object CMakeFiles/test_vectorized_density.dir/tests/test_vectorized_density.cpp.o
+[ 60%] Built target test_pipeline_signal_delivery
+[ 61%] Building CXX object CMakeFiles/test_conservative_density_parity.dir/tests/test_conservative_density_parity.cpp.o
+[ 62%] Linking CXX executable test_vectorized_density
+[ 62%] Built target test_vectorized_density
+[ 63%] Building CXX object CMakeFiles/test_density_parity_gate.dir/tests/test_density_parity_gate.cpp.o
+[ 63%] Linking CXX executable test_conservative_density_parity
+[ 63%] Built target test_conservative_density_parity
+[ 63%] Building CXX object CMakeFiles/test_pipeline_density_oracle.dir/tests/test_pipeline_density_oracle.cpp.o
+[ 63%] Linking CXX executable test_density_parity_gate
+[ 63%] Built target test_density_parity_gate
+[ 64%] Building CXX object CMakeFiles/test_density_oracle_sampling.dir/tests/test_density_oracle_sampling.cpp.o
+[ 65%] Linking CXX executable test_pipeline_density_oracle
+[ 65%] Built target test_pipeline_density_oracle
+[ 65%] Building CXX object CMakeFiles/test_density_evaluation_scheduler.dir/tests/test_density_evaluation_scheduler.cpp.o
+[ 65%] Linking CXX executable test_density_evaluation_scheduler
+[ 65%] Linking CXX executable test_density_oracle_sampling
+[ 65%] Built target test_density_evaluation_scheduler
+[ 66%] Building CXX object CMakeFiles/test_scheduled_density_pipeline.dir/tests/test_scheduled_density_pipeline.cpp.o
+[ 66%] Built target test_density_oracle_sampling
+[ 67%] Building CXX object CMakeFiles/test_scheduled_consumer_pump.dir/tests/test_scheduled_consumer_pump.cpp.o
+[ 67%] Linking CXX executable test_scheduled_density_pipeline
+[ 67%] Built target test_scheduled_density_pipeline
+[ 67%] Linking CXX executable test_scheduled_consumer_pump
+[ 68%] Building CXX object CMakeFiles/test_latency_histogram.dir/tests/test_latency_histogram.cpp.o
+[ 68%] Built target test_scheduled_consumer_pump
+[ 68%] Building CXX object CMakeFiles/test_fault_injection.dir/tests/test_fault_injection.cpp.o
+[ 68%] Linking CXX executable test_latency_histogram
+[ 68%] Built target test_latency_histogram
+[ 68%] Building CXX object CMakeFiles/test_replay_harness.dir/tests/test_replay_harness.cpp.o
+[ 68%] Linking CXX executable test_fault_injection
+[ 68%] Built target test_fault_injection
+[ 68%] Building CXX object CMakeFiles/test_replay_trace.dir/tests/test_replay_trace.cpp.o
+[ 69%] Linking CXX executable test_replay_harness
+[ 69%] Built target test_replay_harness
+[ 69%] Building CXX object CMakeFiles/test_snapshot_seed_replay.dir/tests/test_snapshot_seed_replay.cpp.o
+[ 69%] Linking CXX executable test_replay_trace
+[ 69%] Built target test_replay_trace
+[ 70%] Building CXX object CMakeFiles/test_state_vector.dir/tests/test_state_vector.cpp.o
+[ 70%] Linking CXX executable test_snapshot_seed_replay
+[ 70%] Built target test_snapshot_seed_replay
+[ 70%] Building CXX object CMakeFiles/test_consumer_pump.dir/tests/test_consumer_pump.cpp.o
+[ 70%] Linking CXX executable test_state_vector
+[ 70%] Built target test_state_vector
+[ 70%] Building CXX object CMakeFiles/test_ipc_abi.dir/tests/test_ipc_abi.cpp.o
+[ 71%] Linking CXX executable test_consumer_pump
+[ 71%] Linking CXX executable test_ipc_abi
+[ 71%] Built target test_consumer_pump
+[ 71%] Building CXX object CMakeFiles/test_consumer_metrics.dir/tests/test_consumer_metrics.cpp.o
+[ 71%] Built target test_ipc_abi
+[ 71%] Building CXX object CMakeFiles/test_thread_affinity.dir/tests/test_thread_affinity.cpp.o
+[ 72%] Linking CXX executable test_thread_affinity
+[ 72%] Built target test_thread_affinity
+[ 73%] Building CXX object CMakeFiles/test_latency_gate.dir/tests/test_latency_gate.cpp.o
+[ 73%] Linking CXX executable test_latency_gate
+[ 74%] Linking CXX executable test_consumer_metrics
+[ 74%] Built target test_latency_gate
+[ 75%] Building CXX object CMakeFiles/test_affinity_matrix.dir/tests/test_affinity_matrix.cpp.o
+[ 75%] Built target test_consumer_metrics
+[ 75%] Building CXX object CMakeFiles/test_latency_campaign.dir/tests/test_latency_campaign.cpp.o
+[ 75%] Linking CXX executable test_affinity_matrix
+[ 76%] Linking CXX executable test_latency_campaign
+[ 76%] Built target test_affinity_matrix
+[ 77%] Building CXX object CMakeFiles/test_cpu_topology.dir/tests/test_cpu_topology.cpp.o
+[ 77%] Built target test_latency_campaign
+[ 78%] Building CXX object CMakeFiles/test_clock_domain.dir/tests/test_clock_domain.cpp.o
+[ 78%] Linking CXX executable test_clock_domain
+[ 78%] Built target test_clock_domain
+[ 78%] Building CXX object CMakeFiles/test_host_clock.dir/tests/test_host_clock.cpp.o
+[ 78%] Linking CXX executable test_cpu_topology
+[ 78%] Built target test_cpu_topology
+[ 79%] Building CXX object CMakeFiles/test_clock_trace_collector.dir/tests/test_clock_trace_collector.cpp.o
+[ 80%] Linking CXX executable test_host_clock
+[ 80%] Built target test_host_clock
+[ 81%] Building CXX object CMakeFiles/test_clock_calibration_session.dir/tests/test_clock_calibration_session.cpp.o
+[ 81%] Linking CXX executable test_clock_trace_collector
+[ 81%] Built target test_clock_trace_collector
+[ 81%] Building CXX object CMakeFiles/test_clock_profile_publisher.dir/tests/test_clock_profile_publisher.cpp.o
+[ 81%] Linking CXX executable test_clock_calibration_session
+[ 81%] Built target test_clock_calibration_session
+[ 81%] Building CXX object CMakeFiles/test_clock_profile_lease.dir/tests/test_clock_profile_lease.cpp.o
+[ 82%] Linking CXX executable test_clock_profile_publisher
+[ 82%] Built target test_clock_profile_publisher
+[ 83%] Linking CXX executable test_clock_profile_lease
+[ 83%] Building CXX object CMakeFiles/test_leased_end_to_end_latency.dir/tests/test_leased_end_to_end_latency.cpp.o
+[ 83%] Built target test_clock_profile_lease
+[ 83%] Building CXX object CMakeFiles/test_leased_profile_rotation.dir/tests/test_leased_profile_rotation.cpp.o
+[ 84%] Linking CXX executable test_leased_end_to_end_latency
+[ 84%] Built target test_leased_end_to_end_latency
+[ 84%] Building CXX object CMakeFiles/test_clock_profile_refresh_scheduler.dir/tests/test_clock_profile_refresh_scheduler.cpp.o
+[ 85%] Linking CXX executable test_leased_profile_rotation
+[ 85%] Built target test_leased_profile_rotation
+[ 85%] Building CXX object CMakeFiles/test_clock_calibration_profile.dir/tests/test_clock_calibration_profile.cpp.o
+[ 85%] Linking CXX executable test_clock_profile_refresh_scheduler
+[ 85%] Built target test_clock_profile_refresh_scheduler
+[ 85%] Building CXX object CMakeFiles/test_clock_calibration_trace.dir/tests/test_clock_calibration_trace.cpp.o
+[ 85%] Linking CXX executable test_clock_calibration_profile
+[ 85%] Built target test_clock_calibration_profile
+[ 86%] Building CXX object CMakeFiles/test_clock_calibration_report.dir/tests/test_clock_calibration_report.cpp.o
+[ 87%] Linking CXX executable test_clock_calibration_trace
+[ 87%] Built target test_clock_calibration_trace
+[ 87%] Building CXX object CMakeFiles/test_clock_calibration_deployment.dir/tests/test_clock_calibration_deployment.cpp.o
+[ 87%] Linking CXX executable test_clock_calibration_report
+[ 87%] Built target test_clock_calibration_report
+[ 87%] Building CXX object CMakeFiles/test_clock_calibration_trace_codec.dir/tests/test_clock_calibration_trace_codec.cpp.o
+[ 88%] Linking CXX executable test_clock_calibration_deployment
+[ 88%] Built target test_clock_calibration_deployment
+[ 88%] Building CXX object CMakeFiles/test_clock_calibration_wire_replay.dir/tests/test_clock_calibration_wire_replay.cpp.o
+[ 89%] Linking CXX executable test_clock_calibration_trace_codec
+[ 89%] Built target test_clock_calibration_trace_codec
+[ 89%] Building CXX object CMakeFiles/test_latency_campaign_runner.dir/tests/test_latency_campaign_runner.cpp.o
+[ 89%] Linking CXX executable test_latency_campaign_runner
+[ 89%] Built target test_latency_campaign_runner
+[ 89%] Building CXX object CMakeFiles/test_end_to_end_latency_campaign.dir/tests/test_end_to_end_latency_campaign.cpp.o
+[ 89%] Linking CXX executable test_clock_calibration_wire_replay
+[ 89%] Built target test_clock_calibration_wire_replay
+[ 89%] Building CXX object CMakeFiles/test_unix_datagram_signal_endpoint.dir/tests/test_unix_datagram_signal_endpoint.cpp.o
+[ 90%] Linking CXX executable test_end_to_end_latency_campaign
+[ 90%] Built target test_end_to_end_latency_campaign
+[ 91%] Building CXX object CMakeFiles/test_posix_signal_quarantine_archive.dir/tests/test_posix_signal_quarantine_archive.cpp.o
+[ 92%] Linking CXX executable test_unix_datagram_signal_endpoint
+[ 92%] Built target test_unix_datagram_signal_endpoint
+[ 92%] Building CXX object CMakeFiles/test_posix_signal_quarantine_archive_scanner.dir/tests/test_posix_signal_quarantine_archive_scanner.cpp.o
+[ 92%] Linking CXX executable test_posix_signal_quarantine_archive
+[ 92%] Built target test_posix_signal_quarantine_archive
+[ 93%] Building CXX object CMakeFiles/test_signal_quarantine_offline_replay_integration.dir/tests/test_signal_quarantine_offline_replay_integration.cpp.o
+[ 94%] Linking CXX executable test_posix_signal_quarantine_archive_scanner
+[ 94%] Built target test_posix_signal_quarantine_archive_scanner
+[ 94%] Building CXX object CMakeFiles/test_posix_signal_quarantine_offline_replay_bridge.dir/tests/test_posix_signal_quarantine_offline_replay_bridge.cpp.o
+[ 94%] Linking CXX executable test_signal_quarantine_offline_replay_integration
+[ 94%] Built target test_signal_quarantine_offline_replay_integration
+[ 95%] Building CXX object CMakeFiles/test_posix_signal_quarantine_offline_transcript_archive.dir/tests/test_posix_signal_quarantine_offline_transcript_archive.cpp.o
+[ 95%] Linking CXX executable test_posix_signal_quarantine_offline_replay_bridge
+[ 95%] Built target test_posix_signal_quarantine_offline_replay_bridge
+[ 95%] Building CXX object CMakeFiles/test_unix_datagram_signal_receiver.dir/tests/test_unix_datagram_signal_receiver.cpp.o
+[ 95%] Linking CXX executable test_posix_signal_quarantine_offline_transcript_archive
+[ 95%] Built target test_posix_signal_quarantine_offline_transcript_archive
+[ 96%] Building CXX object CMakeFiles/test_unix_datagram_signal_session_binding.dir/tests/test_unix_datagram_signal_session_binding.cpp.o
+[ 96%] Linking CXX executable test_unix_datagram_signal_receiver
+[ 96%] Built target test_unix_datagram_signal_receiver
+[ 97%] Building CXX object CMakeFiles/test_unix_datagram_signal_session_coordinator.dir/tests/test_unix_datagram_signal_session_coordinator.cpp.o
+[ 97%] Linking CXX executable test_unix_datagram_signal_session_binding
+[ 97%] Built target test_unix_datagram_signal_session_binding
+[ 98%] Building CXX object CMakeFiles/test_ipc_cross_process.dir/tests/test_ipc_cross_process.cpp.o
+[ 98%] Linking CXX executable test_unix_datagram_signal_session_coordinator
+[ 98%] Linking CXX executable test_ipc_cross_process
+[ 98%] Built target test_ipc_cross_process
+[ 98%] Built target test_unix_datagram_signal_session_coordinator
+[ 98%] Building CXX object CMakeFiles/test_named_shm_region.dir/tests/test_named_shm_region.cpp.o
+[ 99%] Building CXX object CMakeFiles/test_posix_shm_ring.dir/tests/test_posix_shm_ring.cpp.o
+[ 99%] Linking CXX executable test_posix_shm_ring
+[100%] Linking CXX executable test_named_shm_region
+[100%] Built target test_posix_shm_ring
+[100%] Built target test_named_shm_region

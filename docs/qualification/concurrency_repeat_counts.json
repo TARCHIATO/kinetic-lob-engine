@@ -1,0 +1,10 @@
+{
+  "release": {
+    "clock_profile_publisher": 20,
+    "leased_profile_rotation": 20
+  },
+  "tsan": {
+    "clock_profile_publisher": 20,
+    "leased_profile_rotation": 20
+  }
+}

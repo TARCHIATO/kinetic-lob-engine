@@ -1,0 +1,61 @@
+{
+  "name": "kinetic-tsan",
+  "repo": "kinetic-lob-engine",
+  "flags": [
+    "-DKINETIC_ENABLE_TSAN=ON",
+    "-DKINETIC_BUILD_BENCHMARKS=OFF"
+  ],
+  "targets": [
+    "test_clock_profile_publisher",
+    "test_leased_profile_rotation"
+  ],
+  "regex": "^(clock_profile_publisher|leased_profile_rotation)$",
+  "repeat": 20,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/kinetic-lob-engine",
+        "-B",
+        "/local/local_host/admission/kinetic-lob-engine/build-kinetic-tsan",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKINETIC_ENABLE_TSAN=ON",
+        "-DKINETIC_BUILD_BENCHMARKS=OFF"
+      ],
+      "exit_code": 0,
+      "seconds": 1.0282547499999999
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/kinetic-lob-engine/build-kinetic-tsan",
+        "--parallel",
+        "2",
+        "--target",
+        "test_clock_profile_publisher",
+        "test_leased_profile_rotation"
+      ],
+      "exit_code": 0,
+      "seconds": 10.802443624999999
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/kinetic-lob-engine/build-kinetic-tsan --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/kinetic-tsan.xml -R '^(clock_profile_publisher|leased_profile_rotation)$' --repeat until-fail:20"
+      ],
+      "exit_code": 0,
+      "seconds": 23.060143167
+    }
+  ],
+  "status": "passed"
+}

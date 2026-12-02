@@ -1,0 +1,57 @@
+{
+  "name": "kinetic-san",
+  "repo": "kinetic-lob-engine",
+  "flags": [
+    "-DKINETIC_ENABLE_ASAN=ON",
+    "-DKINETIC_ENABLE_UBSAN=ON",
+    "-DKINETIC_BUILD_BENCHMARKS=OFF"
+  ],
+  "targets": null,
+  "regex": null,
+  "repeat": null,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/kinetic-lob-engine",
+        "-B",
+        "/local/local_host/admission/kinetic-lob-engine/build-kinetic-san",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKINETIC_ENABLE_ASAN=ON",
+        "-DKINETIC_ENABLE_UBSAN=ON",
+        "-DKINETIC_BUILD_BENCHMARKS=OFF"
+      ],
+      "exit_code": 0,
+      "seconds": 1.035330292
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/kinetic-lob-engine/build-kinetic-san",
+        "--parallel",
+        "2"
+      ],
+      "exit_code": 0,
+      "seconds": 32.224937083
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/kinetic-lob-engine/build-kinetic-san --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/kinetic-san.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 23.724038209
+    }
+  ],
+  "status": "passed"
+}

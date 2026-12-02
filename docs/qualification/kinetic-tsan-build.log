@@ -1,0 +1,56 @@
+[  0%] Building CXX object CMakeFiles/kinetic_contract.dir/src/contract/CanonicalRecord.cpp.o
+[  0%] Building CXX object CMakeFiles/kinetic_contract.dir/src/ipc/ControlBlock.cpp.o
+[  5%] Building CXX object CMakeFiles/kinetic_contract.dir/src/ipc/SharedMemoryRegion.cpp.o
+[  5%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sequencing/SequenceAnalyzer.cpp.o
+[  5%] Building CXX object CMakeFiles/kinetic_contract.dir/src/snapshot/SnapshotBuffer.cpp.o
+[ 10%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sph/DensityEngine.cpp.o
+[ 10%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/OperatorSplitSolver.cpp.o
+[ 15%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/PdeForcingModel.cpp.o
+[ 15%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/PdeAcceptanceGate.cpp.o
+[ 15%] Building CXX object CMakeFiles/kinetic_contract.dir/src/pde/BoundedPdeStepper.cpp.o
+[ 21%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/FeatureEngine.cpp.o
+[ 21%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/DecayedOfi.cpp.o
+[ 26%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/MultiHorizonOfi.cpp.o
+[ 26%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/OfiDeploymentGate.cpp.o
+[ 26%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/MultiHorizonPressure.cpp.o
+[ 31%] Building CXX object CMakeFiles/kinetic_contract.dir/src/features/PressureDeploymentGate.cpp.o
+[ 31%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/DeterministicSignal.cpp.o
+[ 36%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PressureSignal.cpp.o
+[ 36%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalDeploymentGate.cpp.o
+[ 36%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalPublication.cpp.o
+[ 42%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalEpochGate.cpp.o
+[ 42%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalOutputConsumer.cpp.o
+[ 42%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalWireCodec.cpp.o
+[ 47%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchive.cpp.o
+[ 47%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchiveAudit.cpp.o
+[ 52%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineArchiveRecord.cpp.o
+[ 52%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineReplayAuthorization.cpp.o
+[ 52%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineReplayCandidate.cpp.o
+[ 57%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplay.cpp.o
+[ 57%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplayCommand.cpp.o
+[ 63%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplaySession.cpp.o
+[ 63%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineReplaySupervisor.cpp.o
+[ 63%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalQuarantineOfflineTranscriptCodec.cpp.o
+[ 68%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalTransportSession.cpp.o
+[ 68%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/SignalSessionWireCodec.cpp.o
+[ 73%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sph/VectorizedDensityEngine.cpp.o
+[ 73%] Building CXX object CMakeFiles/kinetic_contract.dir/src/sph/WendlandC2Kernel.cpp.o
+[ 73%] Building CXX object CMakeFiles/kinetic_contract.dir/src/performance/HostClock.cpp.o
+[ 78%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineReplayBridge.cpp.o
+[ 78%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineTranscriptArchive.cpp.o
+[ 84%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineOfflineTranscriptVerifier.cpp.o
+[ 84%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineArchive.cpp.o
+[ 84%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/PosixSignalQuarantineArchiveScanner.cpp.o
+[ 89%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalEndpoint.cpp.o
+[ 89%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalReceiver.cpp.o
+[ 89%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalSessionBinding.cpp.o
+[ 94%] Building CXX object CMakeFiles/kinetic_contract.dir/src/signal/UnixDatagramSignalSessionCoordinator.cpp.o
+[ 94%] Linking CXX static library libkinetic_contract.a
+[ 94%] Built target kinetic_contract
+[ 94%] Building CXX object CMakeFiles/test_clock_profile_publisher.dir/tests/test_clock_profile_publisher.cpp.o
+[100%] Linking CXX executable test_clock_profile_publisher
+[100%] Built target test_clock_profile_publisher
+[ 94%] Built target kinetic_contract
+[ 94%] Building CXX object CMakeFiles/test_leased_profile_rotation.dir/tests/test_leased_profile_rotation.cpp.o
+[100%] Linking CXX executable test_leased_profile_rotation
+[100%] Built target test_leased_profile_rotation
